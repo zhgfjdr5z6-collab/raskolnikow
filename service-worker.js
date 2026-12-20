@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anatomy-upper-limb-v11-atlas';
+const CACHE_NAME = 'anatomy-upper-limb-v12-relationship-slots';
 const APP_SHELL = [
   './',
   './index.html',
